@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0930-binary-subarrays-with-sum](https://github.com/SatyamSingh-16/DSA/tree/master/0930-binary-subarrays-with-sum) |
 | [0977-squares-of-a-sorted-array](https://github.com/SatyamSingh-16/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/SatyamSingh-16/DSA/tree/master/1004-max-consecutive-ones-iii) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/SatyamSingh-16/DSA/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/SatyamSingh-16/DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1019-next-greater-node-in-linked-list](https://github.com/SatyamSingh-16/DSA/tree/master/1019-next-greater-node-in-linked-list) |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/SatyamSingh-16/DSA/tree/master/1074-number-of-submatrices-that-sum-to-target) |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0532-k-diff-pairs-in-an-array](https://github.com/SatyamSingh-16/DSA/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/SatyamSingh-16/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/SatyamSingh-16/DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/SatyamSingh-16/DSA/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/SatyamSingh-16/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2971-find-polygon-with-the-largest-perimeter](https://github.com/SatyamSingh-16/DSA/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 ## Counting
@@ -570,6 +572,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/SatyamSingh-16/DSA/tree/master/0011-container-with-most-water) |
 | [0179-largest-number](https://github.com/SatyamSingh-16/DSA/tree/master/0179-largest-number) |
 | [0410-split-array-largest-sum](https://github.com/SatyamSingh-16/DSA/tree/master/0410-split-array-largest-sum) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/SatyamSingh-16/DSA/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [2971-find-polygon-with-the-largest-perimeter](https://github.com/SatyamSingh-16/DSA/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 ## Data Stream
 |  |
